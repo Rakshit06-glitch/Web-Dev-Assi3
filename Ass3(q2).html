@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flexbox Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+header, footer, .sidebar, .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.header {
+  background-color: #e1edff;
+  color: #1e3a64;
+  height: 80px;
+}
+
+.footer {
+  background-color: #503872;
+  color: #090909;
+  height: 80px;
+}
+
+.main-body {
+  display: flex;
+  gap: 15px;
+}
+
+.sidebar {
+  flex: 1;
+  background-color: #f14e4e;
+  color: #111111;
+  min-height: 220px;
+}
+
+.content-area {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.content-1 {
+  flex: 1;
+  background-color: #8b4f4f;
+  color: #080808;
+}
+
+.content-2 {
+  flex: 1;
+  background-color: #d7c56a;
+  color: #0b0b0b;
+}
+</style>
+<body>
+
+  <div class="container">
+    <header class="header">Header</header>
+    
+    <div class="main-body">
+      <aside class="sidebar">Sidebar</aside>
+      
+      <div class="content-area">
+        <div class="content content-1">Content 1</div>
+        <div class="content content-2">Content 2</div>
+      </div>
+    </div>
+    
+    <footer class="footer">Footer</footer>
+  </div>
+
+</body>
+</html>
